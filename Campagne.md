@@ -5,10 +5,10 @@ brigade:
     background: Ressources/background.png
     show_lunar_state: true
     entries:
-      - title: Mouvements sous couverts
+      - title: Quarante Thalers
       - location: Lin'an
-      - date: 1137-03-13
-      - Météo : Frisquet ensoleillé
+      - date: 1137-03-19
+      - Météo : Doux, ensoleillé
 ---
 
 # Hot notes
