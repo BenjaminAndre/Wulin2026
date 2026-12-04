@@ -8,4 +8,5 @@ element: Terre
 > "On a tous nos screts."
 ### 🗺 Origine
 * Double identité secrète de [[Shi Gun]].
+* "Chat Discret" chez les conjurés
 Voir **[[Shi Gun]]**.
