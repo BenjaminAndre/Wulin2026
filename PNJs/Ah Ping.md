@@ -23,4 +23,4 @@ element: Bois
 * **[[Ah Jiao]]** **:** En est le père
 
 ### 💡 Interactions avec les PJs
-* **Dérange** : il mène une enquête sur [[Hu Bao]] qui pourrait le compromettre, entrainant [[Lin Chu]] avec.
+* **Dérange** : il mène une enquête sur [[Hu Bao]] qui pourrait le compromettre, entrainant [[Lin Shu]] avec.

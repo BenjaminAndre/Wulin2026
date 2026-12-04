@@ -15,4 +15,4 @@ Possède un chaîne de production de riz, de terres à boutiques.
 ### 💡 Interactions avec les PNJs
 * [[Canneton]] a prit son cuivre (quand sous identité de [[Shi Pai]]), mais tente d'être bienveillante.
 * Son secret est connu par [[Hu Bao]], qui va faire du chantage.
-* 
+* S'entend bien avec [[Aile de la nuit]] car papoté leurs envies

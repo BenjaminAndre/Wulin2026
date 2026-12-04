@@ -10,7 +10,7 @@ element: Bois
 
 > "Todo."
 ### 🗺 Origine
-* À appris sont métier avec [[Lin Chu]].
+* À appris sont métier avec [[Lin Shu]].
 
 ### 🎭 Personnalité
 * **Masque :** Une poétesse et courtisane acceptant de coucher avec ses clients.
@@ -19,7 +19,7 @@ element: Bois
 
 
 ### 🔗 Relations
-* **[[Lin Chu]] :** A appris son métier avec, un peu comme une petite soeur.
+* **[[Lin Shu]] :** A appris son métier avec, un peu comme une petite soeur.
 
 ### 💡 Interactions avec les PJs
 * 

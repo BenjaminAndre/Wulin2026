@@ -22,7 +22,7 @@ element: Terre
 ### 🔗 Relations
 * **[[Pu Moli]] :** Confiance commerciale totale, transactions récurrentes.
 * **[[Factions/Qin Hui|Qin Hui]] :** Inquiétude grandissante
-* **[[Lin Chu]] :** Méfiance par rapport à ses fournitures en viande.
+* **[[Lin Shu]] :** Méfiance par rapport à ses fournitures en viande.
 
 ### 💡 Interactions avec les PJs
 * A cuisiné la viande "louche" de Lin Chu.
